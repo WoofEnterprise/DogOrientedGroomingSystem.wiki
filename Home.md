@@ -12,5 +12,3 @@ Our services include:
 - Cutting fur
 - Cutting nails
 - Giving hugs and kisses
-
-![](https://raw.githubusercontent.com/WoofEnterprise/DogOrientedGroomingSystem/master/wiki/woof-logo.png)
