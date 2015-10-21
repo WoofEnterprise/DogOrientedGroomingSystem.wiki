@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/WoofEnterprise/DogOrientedGroomingSystem/master/wiki/woof-logo.png)
