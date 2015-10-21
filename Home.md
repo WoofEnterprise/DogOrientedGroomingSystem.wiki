@@ -1,4 +1,4 @@
-Welcome to the DogOrientedGroomingSystem (DOGS) wiki!
+Welcome to the DogOrientedGroomingSystem (DOG System) wiki!
 
 > "Woof woof woofy, wooof woof wooof!"
   -- <cite>One of our satisfied customers.</cite>
