@@ -2,4 +2,8 @@ The DOG System is a robust, modern and scalable system designed by Woof Enterpri
 
 # Use case diagram
 
-[[https://raw.githubusercontent.com/SilviaVig/DogOrientedGroomingSystem/master/wiki/use-case.png]]
+[[https://raw.githubusercontent.com/WoofEnterprise/DogOrientedGroomingSystem/master/wiki/use-case.png]]
+
+# Use case diagram
+
+[[https://raw.githubusercontent.com/WoofEnterprise/DogOrientedGroomingSystem/master/wiki/class-diagram.png]]
