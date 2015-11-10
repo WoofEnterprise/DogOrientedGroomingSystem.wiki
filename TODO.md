@@ -1,0 +1,1 @@
+- rework `equals` and `hashCode` methods to use the `id` attribute
